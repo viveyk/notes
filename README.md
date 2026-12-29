@@ -1,0 +1,1 @@
+This is just a follow along repository for [part 3 of fullstackopen](https://fullstackopen.com/en/part3/deploying_app_to_internet) where I practiced deploying a React frontend and express backend site to the web. (It was deployed with Render, but I took down the site since I didn't want it consuming server space for no reason)
